@@ -1,0 +1,25 @@
+class Data{
+  static List<ListModel> list = <ListModel>[
+    ListModel(image: AppAssets.product13),
+    ListModel(image: AppAssets.product14),
+    ListModel(image: AppAssets.product15),
+    ListModel(image:AppAssets.product16),
+    ListModel(image: AppAssets.product17),
+    ListModel(image: AppAssets.product18),
+    ListModel(image: AppAssets.product19),
+    ListModel(image: AppAssets.product20),
+
+  ];
+}
+
+class AppAssets {
+    static String product13 = 'https://i.pinimg.com/564x/ce/fd/6a/cefd6a89dbd58e0340e985e2ec6efaf8.jpg';
+  static String product14 = 'https://tadharrma.com/wp-content/uploads/2024/04/shankar-ji.jpg';
+  static String product15 = 'https://cms.brightsun.co.uk/uploads/09-03-2021-08-22Shiva-Temples-in-India-Best-Travel-Agency-Brightsun-India.jpg';
+  static String product16 = 'https://www.tourmyindia.com/blog//wp-content/uploads/2021/03/Shiva-Temples-in-India.jpg';
+  static String product17 = 'https://religionworld.s3.ap-south-1.amazonaws.com/uploads/2018/02/headline.jpeg';
+  static String product18 = 'https://i.pinimg.com/videos/thumbnails/originals/2c/8d/81/2c8d81973b46bc6ace73bd42a6e3b238.0000000.jpg';
+  static String product19 = 'https://i.pinimg.com/736x/0b/be/71/0bbe719d4570a176f1e85c8ec07d3209.jpg';
+  static String product20 = 'https://i.pinimg.com/736x/10/64/80/106480f2c499a084999ed918fc487999.jpg';
+
+}
